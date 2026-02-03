@@ -1,7 +1,7 @@
 from pythonwarrior.position import Position
 
 
-class AbilityBase(object):
+class AbilityBase:
     def __init__(self, unit):
         self._unit = unit
 

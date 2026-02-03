@@ -1,4 +1,4 @@
-class Config(object):
+class Config:
     delay = None
     in_stream = None
     out_stream = None

@@ -9,7 +9,7 @@ class Shoot(AbilityBase):
     def perform(self, direction='forward'):
         self.verify_direction(direction)
         units = self.multi_unit(direction, range(1, 4))
-        units = filter(lambda unit: unit, units)
+        units = list(filter(lambda unit: unit, units))
         if len(units):
             receiver = units[0]
             self._unit.say("shoots %(direction)s and hits %(receiver)s" %
@@ -19,4 +19,4 @@ class Shoot(AbilityBase):
             self._unit.say("shoots and hits nothing")
 
     def multi_unit(self, direction, range_list):
-        return map(lambda n: self.unit(direction, n), range_list)
+        return list(map(lambda n: self.unit(direction, n), range_list))

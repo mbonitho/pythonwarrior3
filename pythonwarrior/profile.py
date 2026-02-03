@@ -8,7 +8,7 @@ from pythonwarrior.level import Level
 from pythonwarrior.tower import Tower
 
 
-class Profile(object):
+class Profile:
     def __init__(self):
         self.epic = False
         self.tower_path = None
@@ -24,7 +24,7 @@ class Profile(object):
         self._player_path = None
 
     def encode(self):
-        return base64.b64encode(pickle.dumps(self))
+        return base64.b64encode(pickle.dumps(self)).decode('ascii')
 
     def save(self):
         self.update_epic_score()

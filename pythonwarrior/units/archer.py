@@ -3,7 +3,7 @@ from pythonwarrior.units.base import UnitBase
 
 class Archer(UnitBase):
     def __init__(self):
-        super(Archer, self).__init__()
+        super().__init__()
         self.max_health = 7
         self.add_abilities('shoot_', 'look')
 

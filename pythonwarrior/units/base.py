@@ -20,7 +20,7 @@ from pythonwarrior.turn import Turn
 from pythonwarrior.ui import UI
 
 
-class UnitBase(object):
+class UnitBase:
     def __init__(self):
         self.position = None
         self._health = None

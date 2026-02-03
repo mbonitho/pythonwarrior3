@@ -12,7 +12,7 @@ from pythonwarrior.units.base import UnitBase
 from pythonwarrior.units.warrior import Warrior
 
 
-class LevelLoader(object):
+class LevelLoader:
     def __init__(self, level):
         self.floor = Floor()
         self.level = level
@@ -56,5 +56,5 @@ class LevelLoader(object):
 
     @staticmethod
     def _unit_to_constant(name):
-        camel = "".join(map(lambda x: x.capitalize(), str(name).split('_')))
+        camel = "".join([x.capitalize() for x in str(name).split('_')])
         return eval(camel)

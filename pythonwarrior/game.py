@@ -9,7 +9,7 @@ from pythonwarrior.tower import Tower
 from pythonwarrior.ui import UI
 
 
-class Game(object):
+class Game:
     def __init__(self):
         self._profile = None
         self._current_level = None
@@ -41,7 +41,7 @@ class Game(object):
 
     def play_epic_mode(self):
         if Config.delay:
-            Config.delay = Config.delay/2
+            Config.delay = Config.delay // 2
 
         self.profile().current_epic_score = 0
         self.profile().current_epic_grades = {}
@@ -138,7 +138,7 @@ class Game(object):
                 'pythonwarrior/%s directory' % self.profile().directory_name())
 
     def profiles(self):
-        return map(lambda profile: Profile.load(profile), self.profile_paths())
+        return list(map(lambda profile: Profile.load(profile), self.profile_paths()))
 
     def profile_paths(self):
         return glob.glob(Config.path_prefix + '/pythonwarrior/**/.profile')
@@ -155,12 +155,12 @@ class Game(object):
         return profile
 
     def towers(self):
-        return map(lambda path: Tower(path), self.tower_paths())
+        return list(map(lambda path: Tower(path), self.tower_paths()))
 
     def tower_paths(self):
         tower_paths = glob.glob(os.path.normpath(os.path.abspath(__file__) +
                                                  '/../towers/*'))
-        tower_paths = filter(lambda path: os.path.isdir(path), tower_paths)
+        tower_paths = list(filter(lambda path: os.path.isdir(path), tower_paths))
         return tower_paths
 
     def current_level(self):
@@ -185,8 +185,8 @@ class Game(object):
                             self.profiles() + [['new', 'New Profile']])
         if profile == 'new':
             profile = self.new_profile()
-            if filter(lambda prof: prof.player_path == profile.player_path,
-                      self.profiles()):
+            if list(filter(lambda prof: prof.player_path == profile.player_path,
+                          self.profiles())):
                 if UI.ask('Are you sure you want to replace your existing'
                           'profile for this tower?'):
                     UI.puts('Replacing existing profile.')

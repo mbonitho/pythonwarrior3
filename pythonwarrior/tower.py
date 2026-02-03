@@ -1,7 +1,7 @@
 import os
 
 
-class Tower(object):
+class Tower:
     def __init__(self, path):
         self.path = os.path.join(os.path.abspath('towers'), path)
 

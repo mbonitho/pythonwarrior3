@@ -1,4 +1,4 @@
-class Space(object):
+class Space:
     def __init__(self, floor, x, y):
         self.floor = floor
         self.x = x

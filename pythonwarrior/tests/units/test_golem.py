@@ -1,4 +1,4 @@
-import mock
+from unittest import mock
 import unittest
 
 from pythonwarrior.units.golem import Golem

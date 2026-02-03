@@ -3,7 +3,7 @@ from pythonwarrior.units.base import UnitBase
 
 class Wizard(UnitBase):
     def __init__(self):
-        super(Wizard, self).__init__()
+        super().__init__()
         self.max_health = 3
         self.add_abilities('shoot_', 'look')
 

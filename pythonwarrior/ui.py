@@ -2,7 +2,7 @@ from pythonwarrior.config import Config
 import time
 
 
-class UI(object):
+class UI:
     @staticmethod
     def puts(msg):
         if Config.out_stream:

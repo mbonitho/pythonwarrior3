@@ -3,7 +3,7 @@ from pythonwarrior.units.base import UnitBase
 
 class Golem(UnitBase):
     def __init__(self):
-        super(Golem, self).__init__()
+        super().__init__()
         self.turn = None
         self.max_health = None
 

@@ -8,7 +8,7 @@ from pythonwarrior.units.golem import Golem
 class Warrior(UnitBase):
 
     def __init__(self, level=None):
-        super(Warrior, self).__init__()
+        super().__init__()
         self.level = level
         self.player_attr = None
         self.name_attr = None
@@ -33,7 +33,7 @@ class Warrior(UnitBase):
 
     def earn_points(self, points):
         self.score = self.score + points
-        print "earns %d points" % points
+        print("earns %d points" % points)
 
     @property
     def attack_power(self):
@@ -59,7 +59,7 @@ class Warrior(UnitBase):
     def perform_turn(self):
         if self.current_turn.action is None:
             self.say('does nothing')
-        super(Warrior, self).perform_turn()
+        super().perform_turn()
 
     def add_golem_abilities(self, *abilities):
         self.golem_abilities += abilities

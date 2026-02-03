@@ -4,7 +4,7 @@ from pythonwarrior.config import Config
 from pythonwarrior.game import Game
 
 
-class Runner(object):
+class Runner:
     def __init__(self, arguments, stdin, stdout):
         self.arguments = arguments
         self.stdin = stdin

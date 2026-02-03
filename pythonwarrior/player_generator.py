@@ -3,7 +3,7 @@ import os
 from jinja2 import Environment, PackageLoader
 
 
-class PlayerGenerator(object):
+class PlayerGenerator:
     def __init__(self, level, previous_level):
         self.level = level
         self.previous_level = previous_level

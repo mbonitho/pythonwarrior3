@@ -1,4 +1,4 @@
-class Position(object):
+class Position:
     DIRECTIONS = ["north", "east", "south", "west"]
     RELATIVE_DIRECTIONS = ["forward", "right", "backward", "left"]
 

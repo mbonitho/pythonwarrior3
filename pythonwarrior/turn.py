@@ -1,12 +1,12 @@
 import functools
 
 
-class Turn(object):
+class Turn:
     def __init__(self, abilities):
         self.action = None
         self.senses = {}
 
-        for name, sense in abilities.iteritems():
+        for name, sense in abilities.items():
             if name.endswith("_"):
                 self.add_action(name)
             else:

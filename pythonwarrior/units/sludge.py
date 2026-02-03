@@ -3,7 +3,7 @@ from pythonwarrior.units.base import UnitBase
 
 class Sludge(UnitBase):
     def __init__(self):
-        super(Sludge, self).__init__()
+        super().__init__()
         self.add_abilities('attack_', 'feel')
         self.max_health = 12
 
