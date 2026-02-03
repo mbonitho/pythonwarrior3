@@ -1,6 +1,7 @@
 .gitignore
 LICENSE
 README.rst
+setup.cfg
 setup.py
 bin/pythonwarrior
 pythonwarrior/__init__.py

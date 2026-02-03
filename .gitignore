@@ -1,2 +1,4 @@
 *.pyc
 .DS_Store
+dist/pythonwarrior-0.0.8-py3-none-any.whl
+dist/pythonwarrior-0.0.8.tar.gz

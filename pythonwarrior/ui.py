@@ -18,7 +18,9 @@ class UI:
     @staticmethod
     def write(msg):
         if Config.out_stream:
-            return Config.out_stream.write(msg)
+            result = Config.out_stream.write(msg)
+            Config.out_stream.flush()
+            return result
 
     @staticmethod
     def gets():
